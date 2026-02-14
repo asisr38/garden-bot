@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-base: 244 248 252;
+  --color-surface: 255 255 255;
+  --color-surface-alt: 244 250 248;
+  --color-ink: 15 23 42;
+  --color-muted: 71 85 105;
+  --color-accent: 15 118 110;
+  --color-accent-soft: 224 242 254;
+  --color-success: 34 197 94;
+  --color-warning: 202 138 4;
+  --color-danger: 220 38 38;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --color-base: 7 12 22;
+  --color-surface: 17 24 39;
+  --color-surface-alt: 15 23 42;
+  --color-ink: 226 232 240;
+  --color-muted: 148 163 184;
+  --color-accent: 20 184 166;
+  --color-accent-soft: 15 39 50;
+  --color-success: 74 222 128;
+  --color-warning: 250 204 21;
+  --color-danger: 248 113 113;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  color: rgb(var(--color-ink));
+  background:
+    radial-gradient(circle at 0% 0%, rgba(20, 184, 166, 0.16), transparent 44%),
+    radial-gradient(circle at 100% 10%, rgba(34, 211, 238, 0.16), transparent 36%),
+    rgb(var(--color-base));
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.22);
+}

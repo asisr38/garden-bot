@@ -1,0 +1,19 @@
+<svg width="196" height="48" viewBox="0 0 196 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="196" height="48" rx="14" fill="url(#paint0_linear_8_3)"/>
+  <rect x="1" y="1" width="194" height="46" rx="13" stroke="white" stroke-opacity="0.14"/>
+  <g transform="translate(12 8)">
+    <rect x="0" y="0" width="32" height="32" rx="10" fill="#0D2330"/>
+    <path d="M15.4 6.2C11.1 6.2 7.6 9.7 7.6 14.1C7.6 20.5 12.8 24.5 16 26.7C19.2 24.5 24.4 20.5 24.4 14.1C24.4 9.7 20.9 6.2 16.6 6.2H15.4Z" fill="#34D399"/>
+    <path d="M16 10.8V22.4" stroke="#DBFFF3" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="23.9" cy="9" r="2.6" fill="#22D3EE"/>
+    <path d="M18.2 11.4L21.6 9.8" stroke="#A5F3FC" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <text x="56" y="21" fill="#E8FAFF" font-size="13" font-family="'IBM Plex Sans', sans-serif" font-weight="600" letter-spacing="0.12em">GARDEN</text>
+  <text x="56" y="36" fill="#F8FFFE" font-size="20" font-family="'Space Grotesk', sans-serif" font-weight="700">Bot</text>
+  <defs>
+    <linearGradient id="paint0_linear_8_3" x1="6" y1="2" x2="190" y2="46" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#155E75"/>
+    </linearGradient>
+  </defs>
+</svg>
